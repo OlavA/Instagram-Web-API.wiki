@@ -1,1 +1,0 @@
-Anchor links to endpoints.
