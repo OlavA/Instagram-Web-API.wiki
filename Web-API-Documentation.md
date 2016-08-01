@@ -17,6 +17,21 @@ Welcome to the Instagram-Web-API wiki!
 
 ***
 
+```accounts/web_create_ajax/```
+
 ```
-...
+Headers:
+ - 
+ - 
+ - 
+
+Cookies:
+ - 
+ - 
+ - 
+
+Payload:
+ -
+ -
+ -
 ```
