@@ -34,10 +34,10 @@ Welcome to the Instagram-Web-API wiki!
 
 ## web
 
-#### friendships
+##### friendships
 
-#### likes
+##### likes
 
-#### comments
+##### comments
 
-#### search
+##### search
