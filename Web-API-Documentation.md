@@ -17,16 +17,3 @@ Welcome to the Instagram-Web-API wiki!
 
 ***
 
-- accounts/
-
-  - web_create_ajax/
-
-  - web_change_profile_picture/
-
-  - activity/
-
-  - edit/
-
-  - logout/
-
-  - login/
