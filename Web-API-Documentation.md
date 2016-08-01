@@ -2,15 +2,15 @@ Welcome to the Instagram-Web-API wiki!
 
 ***
 
-`- **host:**`
-  `- instagram.com`
+- **host:**
+  - instagram.com
 
-`- **schemes:**`
-  `- https`
+- **schemes:**
+  - https
 
-`- **basePath:**`
-  `- /`
+- **basePath:**
+  - /
 
-`- **produces:**`
-  `- application/json`
-  `- text/html`
+- **produces:**
+  - application/json
+  - text/html
