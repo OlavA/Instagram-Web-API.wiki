@@ -19,6 +19,8 @@ Welcome to the Instagram-Web-API wiki!
 
 ## accounts/web_create_ajax/
 
+< Creates account on successful response. >
+
 - path:
   - accounts/web_create_ajax/
 
@@ -43,7 +45,48 @@ Welcome to the Instagram-Web-API wiki!
   - ig_pr: 1
   - ig_vw: 1920
 
-- request-contents:
+- request-parameters:
+  - None
+
+- request-data:
+  - email: ...
+  - password: ...
+  - username: ...
+  - first_name: ...
+
+
+## accounts/web_create_ajax/attempt/
+
+< Checks if request data is valid for account creation. >
+
+- path:
+  - accounts/web_create_ajax/attempt/
+
+- method: 
+  - POST
+
+- request-headers:
+  - origin: https://www.instagram.com
+  - x-instagram-ajax: 1
+  - user-agent: ...
+  - content-type: application/x-www-form-urlencoded
+  - accept: \*/\*
+  - x-requested-with: XMLHttpRequest
+  - x-csrftoken: ...
+  - referer: https://www.instagram.com/
+  - accept-encoding: gzip, deflate, br
+  - accept-language: nl-NL,nl;q=0.8,en-US;q=0.6,en;q=0.4
+
+- request-cookies:
+  - mid: ...
+  - csrftoken: ...
+  - ig_pr: 1
+  - ig_vw: 1920
+
+- request-parameters:
+  - None
+
+- request-data:
   - email: ...
   - password: ...
   - username: ...
