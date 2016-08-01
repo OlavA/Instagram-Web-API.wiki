@@ -197,3 +197,48 @@ Welcome to the Instagram-Web-API wiki!
 
 - request-data:
   - None
+
+
+## accounts/edit/
+
+< Updates profile details. >
+
+- path:
+  - accounts/edit/
+
+- method: 
+  - POST
+
+- request-headers:
+  - origin: https://www.instagram.com
+  - x-instagram-ajax: 1
+  - user-agent: ...
+  - content-type: application/x-www-form-urlencoded
+  - accept: \*/\*
+  - x-requested-with: XMLHttpRequest
+  - x-csrftoken: ...
+  - referer: https://www.instagram.com/
+  - accept-encoding: gzip, deflate, br
+  - accept-language: nl-NL,nl;q=0.8,en-US;q=0.6,en;q=0.4
+
+- request-cookies:
+  - mid: ...
+  - csrftoken: ...
+  - ig_pr: 1
+  - ig_vw: 1920
+  - s_network: 
+  - ds_user_id: ...
+  - session_id: ...
+
+- request-parameters:
+  - None
+
+- request-data:
+  - first_name: ...
+  - email: ...
+  - username: ...
+  - phone_number: ...
+  - gender: 1 | 2 | 3
+  - biography: ...
+  - external_url: ...
+  - chaining_enabled: on | off
