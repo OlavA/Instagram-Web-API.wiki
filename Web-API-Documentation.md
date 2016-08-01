@@ -95,7 +95,7 @@ Welcome to the Instagram-Web-API wiki!
 
 ## accounts/web_change_profile_picture/
 
-< Uploads and sets profile picture. Uploaded using multipart form-data.>
+< Uploads and sets profile picture. Uploaded using multipart form-data. >
 
 - path:
   - accounts/web_change_profile_picture/
@@ -129,3 +129,37 @@ Welcome to the Instagram-Web-API wiki!
 
 - request-data:
   - profile_pic: \<file_name, file\>
+
+
+## accounts/activity/
+
+< Retrieves activity feed as shown on dashboard. >
+
+- path:
+  - accounts/activity/
+
+- method: 
+  - GET
+
+- request-headers:
+  - user-agent: ...
+  - accept: \*/\*
+  - x-requested-with: XMLHttpRequest
+  - referer: https://www.instagram.com/
+  - accept-encoding: gzip, deflate, sdch, br
+  - accept-language: nl-NL,nl;q=0.8,en-US;q=0.6,en;q=0.4
+
+- request-cookies:
+  - mid: ...
+  - csrftoken: ...
+  - ig_pr: 1
+  - ig_vw: 1920
+  - s_network: 
+  - ds_user_id: ...
+  - session_id: ...
+
+- request-parameters:
+  - __a: 1
+
+- request-data:
+  - None
