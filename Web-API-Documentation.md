@@ -17,7 +17,7 @@ Welcome to the Instagram-Web-API wiki!
 
 ***
 
-```accounts/web_create_ajax/```
+`accounts/web_create_ajax/`
 
 ```
     Headers:
