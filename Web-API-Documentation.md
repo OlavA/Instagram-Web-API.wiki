@@ -17,6 +17,8 @@ Welcome to the Instagram-Web-API wiki!
 
 ***
 
+## accounts/web_create_ajax
+
 - path:
   - accounts/web_create_ajax/
 
@@ -31,7 +33,7 @@ Welcome to the Instagram-Web-API wiki!
   - accept: */*
   - x-requested-with: XMLHttpRequest
   - x-csrftoken: ...
-  - referer: https://www.instagram.com
+  - referer: https://www.instagram.com/
   - accept-encoding: gzip, deflate, br
   - accept-language: nl-NL,nl;q=0.8,en-US;q=0.6,en;q=0.4
 
