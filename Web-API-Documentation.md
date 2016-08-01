@@ -107,7 +107,7 @@ Welcome to the Instagram-Web-API wiki!
   - origin: https://www.instagram.com
   - x-instagram-ajax: 1
   - user-agent: ...
-  - content-type: multipart/form-data; boundary=<form boundary>
+  - content-type: multipart/form-data; boundary=\<form boundary\>
   - accept: \*/\*
   - x-requested-with: XMLHttpRequest
   - x-csrftoken: ...
@@ -128,4 +128,4 @@ Welcome to the Instagram-Web-API wiki!
   - None
 
 - request-data:
-  - profile_pic: <file_name, file>
+  - profile_pic: \<file_name, file\>
