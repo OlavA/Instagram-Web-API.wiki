@@ -3,7 +3,7 @@ Welcome to the Instagram-Web-API wiki!
 ***
 
 - **host:**
-  - instagram.com
+  - _www._instagram.com
 
 - **schemes:**
   - https
