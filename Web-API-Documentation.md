@@ -91,3 +91,41 @@ Welcome to the Instagram-Web-API wiki!
   - password: ...
   - username: ...
   - first_name: ...
+
+
+## accounts/web_change_profile_picture/
+
+< Uploads and sets profile picture. Uploaded using multipart form-data.>
+
+- path:
+  - accounts/web_change_profile_picture/
+
+- method: 
+  - POST
+
+- request-headers:
+  - origin: https://www.instagram.com
+  - x-instagram-ajax: 1
+  - user-agent: ...
+  - content-type: multipart/form-data; boundary=<form boundary>
+  - accept: \*/\*
+  - x-requested-with: XMLHttpRequest
+  - x-csrftoken: ...
+  - referer: https://www.instagram.com/
+  - accept-encoding: gzip, deflate, br
+  - accept-language: nl-NL,nl;q=0.8,en-US;q=0.6,en;q=0.4
+
+- request-cookies:
+  - mid: ...
+  - csrftoken: ...
+  - ig_pr: 1
+  - ig_vw: 1920
+  - s_network: 
+  - ds_user_id: ...
+  - session_id: ...
+
+- request-parameters:
+  - None
+
+- request-data:
+  - profile_pic: <file_name, file>
