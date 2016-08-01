@@ -41,15 +41,3 @@ Welcome to the Instagram-Web-API wiki!
 #### comments
 
 #### search
-
-
-### query
-
-
-### p
-
-
-### explore
-
-
-### challenge
