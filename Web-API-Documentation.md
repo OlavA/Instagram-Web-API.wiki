@@ -32,6 +32,7 @@ Welcome to the Instagram-Web-API wiki!
 ##### login/
 
 
+
 ## web/
 
 ##### friendships/
@@ -41,3 +42,19 @@ Welcome to the Instagram-Web-API wiki!
 ##### comments/
 
 ##### search/
+
+
+
+## query/
+
+
+
+## p/
+
+
+
+## explore/
+
+
+
+## challenge/
