@@ -163,3 +163,37 @@ Welcome to the Instagram-Web-API wiki!
 
 - request-data:
   - None
+
+
+## accounts/edit/
+
+< Retrieves current profile details. >
+
+- path:
+  - accounts/edit/
+
+- method: 
+  - GET
+
+- request-headers:
+  - user-agent: ...
+  - accept: \*/\*
+  - x-requested-with: XMLHttpRequest
+  - referer: https://www.instagram.com/
+  - accept-encoding: gzip, deflate, sdch, br
+  - accept-language: nl-NL,nl;q=0.8,en-US;q=0.6,en;q=0.4
+
+- request-cookies:
+  - mid: ...
+  - csrftoken: ...
+  - ig_pr: 1
+  - ig_vw: 1920
+  - s_network: 
+  - ds_user_id: ...
+  - session_id: ...
+
+- request-parameters:
+  - __a: 1
+
+- request-data:
+  - None
