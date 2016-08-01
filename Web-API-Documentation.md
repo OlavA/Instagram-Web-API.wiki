@@ -17,21 +17,26 @@ Welcome to the Instagram-Web-API wiki!
 
 ***
 
-`accounts/web_create_ajax/`
+- path:
+  - accounts/web_create_ajax/
 
-```
-    Headers:
-     - 
-     - 
-     - 
+- method: 
+  - POST
 
-    Cookies:
-     - 
-     - 
-     - 
+- request-headers:
+  - origin: https://www.instagram.com
+  - x-instagram-ajax: 1
+  - user-agent: ...
+  - content-type: application/x-www-form-urlencoded
+  - accept: */*
+  - x-requested-with: XMLHttpRequest
+  - x-csrftoken: ...
+  - referer: https://www.instagram.com
+  - accept-encoding: gzip, deflate, br
+  - accept-language: nl-NL,nl;q=0.8,en-US;q=0.6,en;q=0.4
 
-    Payload:
-     -
-     -
-     -
-```
+- request-cookies:
+  - mid: ...
+  - csrftoken: ...
+  - ig_pr: 1
+  - ig_vw: 1920
