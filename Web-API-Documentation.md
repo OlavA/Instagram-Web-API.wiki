@@ -17,44 +17,16 @@ Welcome to the Instagram-Web-API wiki!
 
 ***
 
-## accounts/
+- accounts/
 
-- ##### web_create_ajax/
+  - web_create_ajax/
 
-- ##### web_change_profile_picture/
+  - web_change_profile_picture/
 
-- ##### activity/
+  - activity/
 
-- ##### edit/
+  - edit/
 
-- ##### logout/
+  - logout/
 
-- ##### login/
-
-
-
-## web/
-
-- ##### friendships/
-
-- ##### likes/
-
-- ##### comments/
-
-- ##### search/
-
-
-
-## query/
-
-
-
-## p/
-
-
-
-## explore/
-
-
-
-## challenge/
+  - login/
