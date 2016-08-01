@@ -30,7 +30,7 @@ Welcome to the Instagram-Web-API wiki!
   - x-instagram-ajax: 1
   - user-agent: ...
   - content-type: application/x-www-form-urlencoded
-  - accept: */*
+  - accept: \*/\*
   - x-requested-with: XMLHttpRequest
   - x-csrftoken: ...
   - referer: https://www.instagram.com/
