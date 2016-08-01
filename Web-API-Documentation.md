@@ -17,7 +17,7 @@ Welcome to the Instagram-Web-API wiki!
 
 ***
 
-### accounts
+## accounts
 
 ##### web_create_ajax
 
@@ -32,7 +32,7 @@ Welcome to the Instagram-Web-API wiki!
 ##### login
 
 
-### web
+## web
 
 #### friendships
 
