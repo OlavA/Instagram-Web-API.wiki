@@ -721,3 +721,110 @@ Welcome to the Instagram-Web-API wiki!
 
 - request-data:
   - None
+
+
+## challenge/
+
+< Retrieves phone verification page. >
+
+- path:
+  - challenge/
+
+- method: 
+  - GET
+
+- request-headers:
+  - user-agent: ...
+  - accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+  - upgrade-insecure-requests: 1
+  - referer: https://www.instagram.com/
+  - accept-encoding: gzip, deflate, sdch, br
+  - accept-language: nl-NL,nl;q=0.8,en-US;q=0.6,en;q=0.4
+
+- request-cookies:
+  - mid: ...
+  - csrftoken: ...
+  - ig_pr: 1
+  - ig_vw: 1920
+  - s_network: 
+  - ds_user_id: ...
+  - session_id: ...
+
+- request-parameters:
+  - None
+
+- request-data:
+  - None
+
+
+## challenge/
+
+< Submit phone or response code depending on verification step. >
+
+- path:
+  - challenge/
+
+- method: 
+  - POST
+
+- request-headers:
+  - user-agent: ...
+  - accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+  - upgrade-insecure-requests: 1
+  - content-type: application/x-www-form-urlencoded
+  - referer: https://www.instagram.com/challenge/
+  - accept-encoding: gzip, deflate, br
+  - accept-language: nl-NL,nl;q=0.8,en-US;q=0.6,en;q=0.4
+
+- request-cookies:
+  - mid: ...
+  - csrftoken: ...
+  - ig_pr: 1
+  - ig_vw: 1920
+  - s_network: 
+  - ds_user_id: ...
+  - session_id: ...
+
+- request-parameters:
+  - None
+
+- request-data:
+  - csrfmiddlewaretoken: ...
+  - phone_number: ...
+   OR
+  - response_code: ...
+
+
+## challenge/reset/
+
+< Reset phone number in phone verification. >
+
+- path:
+  - challenge/reset/
+
+- method: 
+  - POST
+
+- request-headers:
+  - user-agent: ...
+  - accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+  - upgrade-insecure-requests: 1
+  - content-type: application/x-www-form-urlencoded
+  - referer: https://www.instagram.com/challenge/
+  - accept-encoding: gzip, deflate, br
+  - accept-language: nl-NL,nl;q=0.8,en-US;q=0.6,en;q=0.4
+
+- request-cookies:
+  - mid: ...
+  - csrftoken: ...
+  - ig_pr: 1
+  - ig_vw: 1920
+  - s_network: 
+  - ds_user_id: ...
+  - session_id: ...
+
+- request-parameters:
+  - None
+
+- request-data:
+  - csrfmiddlewaretoken: ...
