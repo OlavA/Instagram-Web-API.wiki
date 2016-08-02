@@ -282,7 +282,7 @@ Welcome to the Instagram-Web-API wiki!
 
 ## accounts/login/ajax/
 
-< Logout. >
+< Login. >
 
 - path:
   - accounts/login/ajax/
@@ -308,6 +308,8 @@ Welcome to the Instagram-Web-API wiki!
   - ig_pr: 1
   - ig_vw: 1920
   - s_network: 
+  - ds_user_id: ...
+  - session_id: ...
 
 - request-parameters:
   - None
@@ -345,6 +347,8 @@ Welcome to the Instagram-Web-API wiki!
   - ig_pr: 1
   - ig_vw: 1920
   - s_network: 
+  - ds_user_id: ...
+  - session_id: ...
 
 - request-parameters:
   - None
@@ -381,6 +385,8 @@ Welcome to the Instagram-Web-API wiki!
   - ig_pr: 1
   - ig_vw: 1920
   - s_network: 
+  - ds_user_id: ...
+  - session_id: ...
 
 - request-parameters:
   - None
@@ -417,6 +423,8 @@ Welcome to the Instagram-Web-API wiki!
   - ig_pr: 1
   - ig_vw: 1920
   - s_network: 
+  - ds_user_id: ...
+  - session_id: ...
 
 - request-parameters:
   - None
@@ -453,6 +461,8 @@ Welcome to the Instagram-Web-API wiki!
   - ig_pr: 1
   - ig_vw: 1920
   - s_network: 
+  - ds_user_id: ...
+  - session_id: ...
 
 - request-parameters:
   - None
@@ -489,6 +499,8 @@ Welcome to the Instagram-Web-API wiki!
   - ig_pr: 1
   - ig_vw: 1920
   - s_network: 
+  - ds_user_id: ...
+  - session_id: ...
 
 - request-parameters:
   - None
@@ -525,6 +537,8 @@ Welcome to the Instagram-Web-API wiki!
   - ig_pr: 1
   - ig_vw: 1920
   - s_network: 
+  - ds_user_id: ...
+  - session_id: ...
 
 - request-parameters:
   - None
@@ -564,6 +578,146 @@ Welcome to the Instagram-Web-API wiki!
   - context: blended | hashtags | users | places
   - query: {query}
   - rank_token: ???
+
+- request-data:
+  - None
+
+
+## query/
+< Query to fetch nodes / data such as media, followers, following etc. >
+
+- path:
+  - query/
+
+- method: 
+  - POST
+
+- request-headers:
+  - origin: https://www.instagram.com
+  - x-instagram-ajax: 1
+  - user-agent: ...
+  - content-type: application/x-www-form-urlencoded
+  - accept: \*/\*
+  - x-requested-with: XMLHttpRequest
+  - x-csrftoken: ...
+  - referer: https://www.instagram.com/
+  - accept-encoding: gzip, deflate, br
+  - accept-language: nl-NL,nl;q=0.8,en-US;q=0.6,en;q=0.4
+
+- request-cookies:
+  - mid: ...
+  - csrftoken: ...
+  - ig_pr: 1
+  - ig_vw: 1920
+  - s_network: 
+  - ds_user_id: ...
+  - session_id: ...
+
+- request-parameters:
+  - None
+
+- request-data:
+  - q: query <- detailed explenation.
+  - ref: explore::sul | users::show | media::show | feed::show | tags::show
+
+
+## {username}/
+
+< Get user / profile data in json format. >
+
+- path:
+  - {username}/
+
+- method: 
+  - GET
+
+- request-headers:
+  - user-agent: ...
+  - accept: \*/\*
+  - x-requested-with: XMLHttpRequest
+  - referer: https://www.instagram.com/
+  - accept-encoding: gzip, deflate, sdch, br
+  - accept-language: nl-NL,nl;q=0.8,en-US;q=0.6,en;q=0.4
+
+- request-cookies:
+  - mid: ...
+  - csrftoken: ...
+  - ig_pr: 1
+  - ig_vw: 1920
+  - s_network: 
+  - ds_user_id: ...
+  - session_id: ...
+
+- request-parameters:
+  - __a: 1
+
+- request-data:
+  - None
+
+
+## p/{shortcode}/
+
+< Get media data in json format. >
+
+- path:
+  - p/{shortcode}/
+
+- method: 
+  - GET
+
+- request-headers:
+  - user-agent: ...
+  - accept: \*/\*
+  - x-requested-with: XMLHttpRequest
+  - referer: https://www.instagram.com/
+  - accept-encoding: gzip, deflate, sdch, br
+  - accept-language: nl-NL,nl;q=0.8,en-US;q=0.6,en;q=0.4
+
+- request-cookies:
+  - mid: ...
+  - csrftoken: ...
+  - ig_pr: 1
+  - ig_vw: 1920
+  - s_network: 
+  - ds_user_id: ...
+  - session_id: ...
+
+- request-parameters:
+  - __a: 1
+
+- request-data:
+  - None
+
+
+## explore/tags/{query}/
+
+< Get explore-page data for {query} in json format. >
+
+- path:
+  - explore/tags/{query}/
+
+- method: 
+  - GET
+
+- request-headers:
+  - user-agent: ...
+  - accept: \*/\*
+  - x-requested-with: XMLHttpRequest
+  - referer: https://www.instagram.com/
+  - accept-encoding: gzip, deflate, sdch, br
+  - accept-language: nl-NL,nl;q=0.8,en-US;q=0.6,en;q=0.4
+
+- request-cookies:
+  - mid: ...
+  - csrftoken: ...
+  - ig_pr: 1
+  - ig_vw: 1920
+  - s_network: 
+  - ds_user_id: ...
+  - session_id: ...
+
+- request-parameters:
+  - __a: 1
 
 - request-data:
   - None
