@@ -350,8 +350,7 @@ Welcome to the Instagram-Web-API wiki!
   - None
 
 - request-data:
-  - username: ...
-  - password: ...
+  - None
 
 
 ## web/friendships/{uid}/unfollow/
@@ -387,5 +386,184 @@ Welcome to the Instagram-Web-API wiki!
   - None
 
 - request-data:
-  - username: ...
-  - password: ...
+  - None
+
+
+## web/likes/{media-id}/like/
+
+< Like media by media-id. >
+
+- path:
+  - web/likes/{media-id}/like/
+
+- method: 
+  - POST
+
+- request-headers:
+  - origin: https://www.instagram.com
+  - x-instagram-ajax: 1
+  - user-agent: ...
+  - content-type: application/x-www-form-urlencoded
+  - accept: \*/\*
+  - x-requested-with: XMLHttpRequest
+  - x-csrftoken: ...
+  - referer: https://www.instagram.com/
+  - accept-encoding: gzip, deflate, br
+  - accept-language: nl-NL,nl;q=0.8,en-US;q=0.6,en;q=0.4
+
+- request-cookies:
+  - mid: ...
+  - csrftoken: ...
+  - ig_pr: 1
+  - ig_vw: 1920
+  - s_network: 
+
+- request-parameters:
+  - None
+
+- request-data:
+  - None
+
+
+## web/likes/{media-id}/unlike/
+
+< Unlike media by media-id. >
+
+- path:
+  - web/likes/{media-id}/unlike/
+
+- method: 
+  - POST
+
+- request-headers:
+  - origin: https://www.instagram.com
+  - x-instagram-ajax: 1
+  - user-agent: ...
+  - content-type: application/x-www-form-urlencoded
+  - accept: \*/\*
+  - x-requested-with: XMLHttpRequest
+  - x-csrftoken: ...
+  - referer: https://www.instagram.com/
+  - accept-encoding: gzip, deflate, br
+  - accept-language: nl-NL,nl;q=0.8,en-US;q=0.6,en;q=0.4
+
+- request-cookies:
+  - mid: ...
+  - csrftoken: ...
+  - ig_pr: 1
+  - ig_vw: 1920
+  - s_network: 
+
+- request-parameters:
+  - None
+
+- request-data:
+  - None
+
+
+## web/comments/{media-id}/add/
+
+< Comment on media by media-id. >
+
+- path:
+  - web/comments/{media-id}/add/
+
+- method: 
+  - POST
+
+- request-headers:
+  - origin: https://www.instagram.com
+  - x-instagram-ajax: 1
+  - user-agent: ...
+  - content-type: application/x-www-form-urlencoded
+  - accept: \*/\*
+  - x-requested-with: XMLHttpRequest
+  - x-csrftoken: ...
+  - referer: https://www.instagram.com/
+  - accept-encoding: gzip, deflate, br
+  - accept-language: nl-NL,nl;q=0.8,en-US;q=0.6,en;q=0.4
+
+- request-cookies:
+  - mid: ...
+  - csrftoken: ...
+  - ig_pr: 1
+  - ig_vw: 1920
+  - s_network: 
+
+- request-parameters:
+  - None
+
+- request-data:
+  - comment_text: nice
+
+
+## web/comments/{media-id}/delete/{comment-id}/
+
+< Delete comment by comment id. >
+
+- path:
+  - web/comments/{media-id}/delete/{comment-id}/
+
+- method: 
+  - POST
+
+- request-headers:
+  - origin: https://www.instagram.com
+  - x-instagram-ajax: 1
+  - user-agent: ...
+  - content-type: application/x-www-form-urlencoded
+  - accept: \*/\*
+  - x-requested-with: XMLHttpRequest
+  - x-csrftoken: ...
+  - referer: https://www.instagram.com/
+  - accept-encoding: gzip, deflate, br
+  - accept-language: nl-NL,nl;q=0.8,en-US;q=0.6,en;q=0.4
+
+- request-cookies:
+  - mid: ...
+  - csrftoken: ...
+  - ig_pr: 1
+  - ig_vw: 1920
+  - s_network: 
+
+- request-parameters:
+  - None
+
+- request-data:
+  - None
+
+
+## web/topsearch/
+
+< Standard search function using {query} and context. >
+
+- path:
+  - web/topsearch/
+
+- method: 
+  - GET
+
+- request-headers:
+  - user-agent: ...
+  - accept: \*/\*
+  - x-requested-with: XMLHttpRequest
+  - referer: https://www.instagram.com/
+  - accept-encoding: gzip, deflate, sdch, br
+  - accept-language: nl-NL,nl;q=0.8,en-US;q=0.6,en;q=0.4
+
+- request-cookies:
+  - mid: ...
+  - csrftoken: ...
+  - ig_pr: 1
+  - ig_vw: 1920
+  - s_network: 
+  - ds_user_id: ...
+  - session_id: ...
+
+- request-parameters:
+  - context: blended | hashtags | users | places
+  - query: {query}
+  - rank_token: ???
+
+- request-data:
+  - None
