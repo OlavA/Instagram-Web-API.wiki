@@ -824,3 +824,7 @@
 
 - request-data:
   - csrfmiddlewaretoken: ...
+
+***
+
+## Error Responses
