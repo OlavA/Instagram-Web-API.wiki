@@ -1,1 +1,0 @@
-< list all possible error responses >
