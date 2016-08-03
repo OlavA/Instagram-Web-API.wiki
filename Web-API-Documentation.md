@@ -825,8 +825,22 @@
 - request-data:
   - csrfmiddlewaretoken: ...
 
-
-
 ***
 
 ## Error Responses
+
+- Status code: xxx
+  - Context: 
+  - Example: 
+
+- Status code: xxx
+  - Context: 
+  - Example: 
+
+- Status code: xxx
+  - Context: 
+  - Example: 
+
+- Status code: xxx
+  - Context: 
+  - Example: 
