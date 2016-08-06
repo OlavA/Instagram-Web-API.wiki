@@ -53,17 +53,12 @@
   - first_name: ...
 
 
-### responses:
+### response:
 
 - successful response:
   - status code: 200
   - content-type: application/json
-  - message: `{"status": "ok", "account_created": true}`
-
-- error response (example):
-  - status code: 200
-  - content-type: application/json
-  - message: `{"status": "ok", "errors": {"username": ["Sorry, that username is taken."], "first_name": ["Ensure this value has at most 30 characters (it has 55)."], "password": ["Create a password at least 6 characters long."], "email": ["Another account is using ... ."]}, "account_created": false}`, `{"status": "ok", "errors": {"ip": ["The IP address you are using has been flagged as an open proxy. If you believe this to be incorrect, please visit http://help.instagram.com/"]}, "account_created": false}` 
+  - message: `{"status": "ok", "account_created": true}` 
 
 ## accounts/web_create_ajax/attempt/
 
