@@ -830,7 +830,7 @@
 ## Error Responses
 
 - Status code: 403
-  - Context: Rate limit 
+  - Context: Rate limit. 
   - Content-Type: text/html
   - Example: `Too many requests. Try again later.`
 
