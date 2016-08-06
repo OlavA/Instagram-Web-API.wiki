@@ -57,7 +57,7 @@
   - `{"status": "ok", "account_created": true}`
 
 - Error response:
-  - `{"status": "ok", "errors": {"username": ["Sorry, that username is taken."], "first_name": ["Ensure this value has at most 30 characters (it has 55)."], "password": ["Create a password at least 6 characters long."], "email": ["Another account is using ... ."]}, "account_created": false}'
+  - `{"status": "ok", "errors": {"username": ["Sorry, that username is taken."], "first_name": ["Ensure this value has at most 30 characters (it has 55)."], "password": ["Create a password at least 6 characters long."], "email": ["Another account is using ... ."]}, "account_created": false}`
 
 ## accounts/web_create_ajax/attempt/
 
