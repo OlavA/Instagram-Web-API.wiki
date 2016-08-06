@@ -829,18 +829,22 @@
 
 ## Error Responses
 
-- Status code: xxx
-  - Context: 
-  - Example: 
+- Status code: 403
+  - Context: Rate limit 
+  - Content-Type: text/html
+  - Example: `Too many requests. Try again later.`
 
-- Status code: xxx
-  - Context: 
-  - Example: 
+- Status code: 400
+  - Context: Soft block.
+  - Content-Type: text/html
+  - Example: `It looks like you were misusing this feature by going too fast. You’ve been temporarily blocked from using it.`
 
-- Status code: xxx
-  - Context: 
-  - Example: 
+- Status code: 400
+  - Context: Feature block on specific media.
+  - Content-Type: text/html
+  - Example: `Too many ...` | `Unable to ...`
 
-- Status code: xxx
-  - Context: 
-  - Example: 
+- Status code: 400
+  - Context: Checkpoint triggered.
+  - Content-Type: application/json
+  - Example: `{"status": "fail", "lock": false, "message": "checkpoint_required", "checkpoint_url": "https://www.instagram.com/challenge/"}`
