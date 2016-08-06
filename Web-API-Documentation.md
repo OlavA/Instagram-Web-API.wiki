@@ -52,15 +52,16 @@
   - username: ...
   - first_name: ...
 
-### Responses:
+### responses:
 
-- Produces:
-  - application/json
+- specifications:
+  - status code: 200
+  - content-type: application/json
 
-- Successful response:
+- successful response:
   - `{"status": "ok", "account_created": true}`
 
-- Error response:
+- error response (example):
   - `{"status": "ok", "errors": {"username": ["Sorry, that username is taken."], "first_name": ["Ensure this value has at most 30 characters (it has 55)."], "password": ["Create a password at least 6 characters long."], "email": ["Another account is using ... ."]}, "account_created": false}`
 
 ## accounts/web_create_ajax/attempt/
@@ -840,21 +841,21 @@
 ## Error Responses
 
 - Status code: 403
-  - Context: Rate limit. 
-  - Content-Type: text/html
-  - Example: `Too many requests. Try again later.`
+  - context: Rate limit. 
+  - content-type: text/html
+  - example: `Too many requests. Try again later.`
 
 - Status code: 400
-  - Context: Soft block.
-  - Content-Type: text/html
-  - Example: `It looks like you were misusing this feature by going too fast. You’ve been temporarily blocked from using it.`
+  - context: Soft block.
+  - content-type: text/html
+  - example: `It looks like you were misusing this feature by going too fast. You’ve been temporarily blocked from using it.`
 
 - Status code: 400
-  - Context: Feature block on specific media.
-  - Content-Type: text/html
-  - Example: `Too many ...` | `Unable to ...`
+  - context: Feature block on specific media.
+  - content-type: text/html
+  - example: `Too many ...` | `Unable to ...`
 
 - Status code: 400
-  - Context: Checkpoint triggered.
-  - Content-Type: application/json
-  - Example: `{"status": "fail", "lock": false, "message": "checkpoint_required", "checkpoint_url": "https://www.instagram.com/challenge/"}`
+  - context: Checkpoint triggered.
+  - content-type: application/json
+  - example: `{"status": "fail", "lock": false, "message": "checkpoint_required", "checkpoint_url": "https://www.instagram.com/challenge/"}`
