@@ -60,6 +60,7 @@
   - content-type: application/json
   - message: `{"status": "ok", "account_created": true}` 
 
+
 ## accounts/web_create_ajax/attempt/
 
 < Checks if request data is valid for account creation. >
@@ -96,6 +97,14 @@
   - password: ...
   - username: ...
   - first_name: ...
+
+
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
 
 
 ## accounts/web_change_profile_picture/
@@ -136,6 +145,14 @@
   - profile_pic: \<file_name, file\>
 
 
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
+
+
 ## accounts/activity/
 
 < Retrieves activity feed as shown on dashboard. >
@@ -170,6 +187,14 @@
   - None
 
 
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
+
+
 ## accounts/edit/
 
 < Retrieves current profile details. >
@@ -202,6 +227,14 @@
 
 - request-data:
   - None
+
+
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
 
 
 ## accounts/edit/
@@ -249,6 +282,14 @@
   - chaining_enabled: on | off
 
 
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
+
+
 ## accounts/logout/
 
 < Logout. >
@@ -283,6 +324,14 @@
 
 - request-data:
   - csrfmiddlewaretoken: \<csrftoken\>
+
+
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
 
 
 ## accounts/login/ajax/
@@ -324,6 +373,14 @@
   - password: ...
 
 
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
+
+
 ## web/friendships/{uid}/follow/
 
 < Follow user by uid. >
@@ -360,6 +417,14 @@
 
 - request-data:
   - None
+
+
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
 
 
 ## web/friendships/{uid}/unfollow/
@@ -400,6 +465,14 @@
   - None
 
 
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
+
+
 ## web/likes/{media-id}/like/
 
 < Like media by media-id. >
@@ -436,6 +509,14 @@
 
 - request-data:
   - None
+
+
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
 
 
 ## web/likes/{media-id}/unlike/
@@ -476,6 +557,14 @@
   - None
 
 
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
+
+
 ## web/comments/{media-id}/add/
 
 < Comment on media by media-id. >
@@ -512,6 +601,14 @@
 
 - request-data:
   - comment_text: nice
+
+
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
 
 
 ## web/comments/{media-id}/delete/{comment-id}/
@@ -552,6 +649,14 @@
   - None
 
 
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
+
+
 ## web/topsearch/
 
 < Standard search function using {query} and context. >
@@ -586,6 +691,14 @@
 
 - request-data:
   - None
+
+
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
 
 
 ## query/
@@ -626,6 +739,14 @@
   - ref: explore::sul | users::show | media::show | feed::show | tags::show
 
 
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
+
+
 ## {username}/
 
 < Get user / profile data in json format. >
@@ -658,6 +779,14 @@
 
 - request-data:
   - None
+
+
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
 
 
 ## p/{shortcode}/
@@ -694,6 +823,14 @@
   - None
 
 
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
+
+
 ## explore/tags/{query}/
 
 < Get explore-page data for {query} in json format. >
@@ -728,6 +865,14 @@
   - None
 
 
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
+
+
 ## challenge/
 
 < Retrieves phone verification page. >
@@ -760,6 +905,14 @@
 
 - request-data:
   - None
+
+
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
 
 
 ## challenge/
@@ -798,6 +951,14 @@
   - phone_number: ... | response_code: ...
 
 
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
+
+
 ## challenge/reset/
 
 < Reset phone number in phone verification. >
@@ -831,6 +992,15 @@
 
 - request-data:
   - csrfmiddlewaretoken: ...
+
+
+### response:
+
+- successful response:
+  - status code: 200
+  - content-type: XXX
+  - message: XXX 
+
 
 ***
 
