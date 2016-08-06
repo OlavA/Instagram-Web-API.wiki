@@ -52,6 +52,10 @@
   - username: ...
   - first_name: ...
 
+### Responses:
+
+- Produces:
+  - application/json
 
 - Successful response:
   - `{"status": "ok", "account_created": true}`
